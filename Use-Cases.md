@@ -22,31 +22,38 @@ Die neue Geschäftsreise wird in der Liste angezeigt und ist für alle Mitarbeit
 ### Alternative Abläufe:
 
 Der Mitarbeiter verlässt die Seite, ohne das Formular abzusenden. Die Reise wird nicht erstellt.
-# Use Case 2: Mitarbeiter kann andere Mitarbeiter zu den Trips hinzufügen
-### Beschreibung:
-Ein Mitarbeiter soll die Möglichkeit haben, andere Mitarbeiter zu einer Geschäftsreise hinzuzufügen.
+Gerne! Hier ist der Use Case für die angegebene Funktion:
 
-### Akteure:
+---
 
+#Use Case 2: Mitarbeiter kann Details eines Trips einsehen
+
+###Beschreibung:
+Ein Mitarbeiter soll die Möglichkeit haben, auf die Details eines Trips zu klicken und zu einer eigenen URL für diesen Trip geleitet zu werden, wo er die genauen Details des Trips sehen kann.
+
+###Akteure:
 Mitarbeiter
-### Vorbedingungen:
 
-Der Mitarbeiter muss eingeloggt sein.
-Der Mitarbeiter muss mindestens eine Geschäftsreise erstellt haben.
-### Schritte:
+###Vorbedingungen:
+- Der Mitarbeiter muss eingeloggt sein.
+- Der Mitarbeiter muss mindestens eine Geschäftsreise erstellt haben oder zu einer Geschäftsreise hinzugefügt worden sein.
 
-Der Mitarbeiter navigiert zur Detailansicht eines bestehenden Trips.
-Das System zeigt die Details des Trips an, einschließlich einer Liste der bereits hinzugefügten Mitarbeiter.
-Der Mitarbeiter klickt auf „Mitarbeiter hinzufügen“.
-Das System zeigt eine Liste aller verfügbaren Mitarbeiter.
-Der Mitarbeiter wählt einen oder mehrere Mitarbeiter aus und klickt auf „Hinzufügen“.
-Das System aktualisiert die Mitarbeiterliste des Trips und speichert die Änderungen im JSON-Server.
-### Nachbedingungen:
+###Schritte:
+1. Der Mitarbeiter navigiert zur Übersicht der bestehenden Trips.
+2. Das System zeigt eine Liste aller verfügbaren Trips an.
+3. Der Mitarbeiter klickt auf einen Trip in der Liste.
+4. Das System leitet den Mitarbeiter zu einer eigenen URL für diesen Trip weiter.
+5. Das System zeigt die Detailansicht des ausgewählten Trips an, einschließlich aller relevanten Informationen wie Datum, Ort, Zweck der Reise, und eine Liste der hinzugefügten Mitarbeiter.
 
-Die ausgewählten Mitarbeiter sind dem Trip hinzugefügt und werden in der Mitarbeiterliste des Trips angezeigt.
-### Alternative Abläufe:
+###Nachbedingungen:
+- Der Mitarbeiter befindet sich auf der URL des ausgewählten Trips und sieht die detaillierten Informationen zu diesem Trip.
 
-Der Mitarbeiter entscheidet sich, keinen Mitarbeiter hinzuzufügen, und kehrt zur Detailansicht des Trips zurück.
+###Alternative Abläufe:
+- Der Mitarbeiter entscheidet sich, keinen Trip auszuwählen, und kehrt zur Übersicht der Trips zurück.
+
+---
+
+Dieser Use Case beschreibt, wie ein Mitarbeiter die Details eines spezifischen Trips einsehen kann, indem er auf einen Eintrag in der Liste der verfügbaren Trips klickt.
 # Use Case 3: Mitarbeiter kann bei den Trips ein Budget festsetzen und das Budget in verschiedene Kategorien unterteilen
 ### Beschreibung:
 Ein Mitarbeiter soll für eine Geschäftsreise ein Gesamtbudget festlegen und dieses Budget in verschiedene Kategorien (z.B. Essen, Unterkunft) unterteilen können.
